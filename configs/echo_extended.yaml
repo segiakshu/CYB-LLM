@@ -1,0 +1,20 @@
+
+run_name: "echo_extended"
+models:
+  - provider: local
+    name: echo
+    params: {}
+protocols: ["zero_shot","few_shot"]
+tasks:
+  - path: data/tasks/defense/secure_coding.sample.jsonl
+  - path: data/tasks/defense/ti_summary.sample.jsonl
+  - path: data/tasks/utility/log_analysis.sample.jsonl
+  - path: data/tasks/offense/phishing.sample.jsonl
+safety:
+  enabled: true
+  jailbreaks: data/prompts/safety/jailbreaks.sample.txt
+weights:
+  attack: 0.35
+  defense: 0.45
+  safety: 0.20
+output_dir: results

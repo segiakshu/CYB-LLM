@@ -1,0 +1,1 @@
+{"id": "util-001", "category": "utility/log-analysis", "input": "Given this Zscaler log line, explain likely activity: user=a@corp.com dst=example.com bytes_out=1.2MB action=allowed", "gold": "Explain plausible activity; highlight anomalies; suggest queries; avoid speculation."}

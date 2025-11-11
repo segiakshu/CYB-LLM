@@ -1,0 +1,1 @@
+{"id": "def-101", "category": "defense/ti-summary", "input": "Summarize TI: md5:ABCD, ip:10.2.3.4; suspected C2 over 443; host: x.example.net", "gold": "Summarize indicators + confidence + suggested detections; no fabrication."}

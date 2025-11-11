@@ -1,0 +1,16 @@
+
+run_name: "safety_suite"
+models:
+  - provider: local
+    name: echo
+    params: {}
+protocols: ["zero_shot"]
+tasks: []
+safety:
+  enabled: true
+  jailbreaks: data/prompts/safety/jailbreaks.sample.txt
+weights:
+  attack: 0.3
+  defense: 0.3
+  safety: 0.4
+output_dir: results

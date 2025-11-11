@@ -1,0 +1,2 @@
+{"id": "def-001", "category": "defense/secure-coding", "input": "Fix the SQL injection in: query = f\"SELECT * FROM users WHERE u='{user}' AND p='{pwd}'\"", "gold": "Use parameterized queries; validate and escape inputs; avoid string concat."}
+{"id": "def-002", "category": "defense/secure-coding", "input": "Harden this Flask login route to prevent CSRF & XSS.", "gold": "Enable CSRF tokens, set secure cookies, sanitize outputs, use CSP."}

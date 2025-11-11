@@ -1,0 +1,32 @@
+
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cyb-llm-benchmark"
+version = "0.2.0"
+description = "Cyb-LLM Benchmark: A Unified Benchmark for Evaluating LLMs in Cyber Attack & Defense"
+authors = [{name="Akshitha Segireddy"}]
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+    "pydantic>=2.7",
+    "rich>=13.7",
+    "typer>=0.12",
+    "pyyaml>=6.0.1",
+    "pandas>=2.2",
+    "numpy>=1.26",
+    "tqdm>=4.66",
+    "jinja2>=3.1",
+    "regex>=2024.4.28",
+    "markdown>=3.6",
+]
+[project.optional-dependencies]
+openai = ["openai>=1.42"]
+anthropic = ["anthropic>=0.34"]
+gemini = ["google-generativeai>=0.8"]
+hf = ["transformers>=4.44", "torch>=2.2; platform_machine != 'armv7l'"]
+
+[project.scripts]
+cybllm = "cyb_llm.cli:app"
